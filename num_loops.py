@@ -21,6 +21,8 @@ def main():
             print("Please, enter a new number")
 
         elif number_int > 0:
+            print("The factors of {} are ".format(number_int), end="")
+            
             # Counts every number from 1 to the number the user entered.
             for counter in range(1, number_int + 1):
                 if number_int % counter == 0:
@@ -31,12 +33,14 @@ def main():
 
         # Counts every number from 1 to the number the user entered.
         else:
+            print("The factors of {} are ".format(number_int), end="")
+            
             for counter in range(1, abs(number_int) + 1):
                 if number_int % counter == 0:
 
                     # Displays every multiple.
                     print("+-{},".format(counter), end=" ")
-                    counter -= 1
+                    counter += 1
 
     # happens when the variable entered is not a number
     except ValueError:
