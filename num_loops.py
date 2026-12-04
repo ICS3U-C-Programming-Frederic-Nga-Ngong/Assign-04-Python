@@ -15,13 +15,12 @@ def main():
     # Check if the number is an integer.
     try:
         number_int = int(number_str)
-        print("The factors of {} are ".format(number_int), end="")
 
         if number_int == 0:
             print("Please, enter a new number")
 
         elif number_int > 0:
-            print("The factors of {} are ".format(number_int), end="")
+            print("The factors of {} are ".format(number_int), end=" ")
 
             # Counts every number from 1 to the number the user entered.
             for counter in range(1, number_int + 1):
@@ -33,7 +32,7 @@ def main():
 
         # Counts every number from 1 to the number the user entered.
         else:
-            print("The factors of {} are ".format(number_int), end="")
+            print("The factors of {} are ".format(number_int), end=" ")
 
             for counter in range(1, abs(number_int) + 1):
                 if number_int % counter == 0:
